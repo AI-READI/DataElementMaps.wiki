@@ -23,3 +23,6 @@
 | QUALIFIER_CONCEPT_ID       | In AI-READI concept mappings, the concept_id may not fully capture post-coordination or laterality (e.g., left eye vs. right eye for visual acuity tests). The qualifier_concept_id column is used to specify these additional attributes, enhancing the precision of mappings to standard terminologies like SNOMED CT or LOINC.|
 | QUALIFIER_SOURCE_VALUE     | The actual string value of the qualifier_concept_id |
 
+
+
+
