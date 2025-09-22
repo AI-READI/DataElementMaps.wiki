@@ -4,7 +4,7 @@
  - Apply FAIR principles (Findable, Accessible, Interoperable, Reusable) through tools such as FAIRshare.
  - Manage variable extensions and create custom concepts to address terminology gaps.
  
- ## Mapping Overview
+
 ## Mapping Overview
  <img width="1805" height="692" alt="image" src="https://github.com/user-attachments/assets/1f70f5fd-debb-40f4-9fe5-7248cea21f8a" />
 
