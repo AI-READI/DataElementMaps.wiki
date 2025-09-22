@@ -6,8 +6,7 @@
  
  ## Mapping Overview
 
-<img width="1840" height="710" alt="image" src="https://github.com/user-attachments/assets/3044252f-6952-42b5-8c68-d86d3fa7cb4c" />
-
+<img width="1612" height="660" alt="image" src="https://github.com/user-attachments/assets/4b9cfc48-379f-46cf-956a-f8b13c5a027f" />
 
 
 
