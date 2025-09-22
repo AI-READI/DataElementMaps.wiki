@@ -19,7 +19,7 @@
 | TARGET_STANDARD_CONCEPT    | standard concept|
 | TARGET_CONCEPT_CODE        | target conccept code |
 | PREDICATE_ID               | The predicate_id in an SSSOM mapping table is a unique identifier for the relationship (or predicate) that describes how the source concept (e.g., a REDCap survey question or variable) is related to the target concept (e.g., a standard terminology concept like SNOMED CT or OHDSI Athena concept_id) Predicate IDs are often drawn from ontologies like SKOS (Simple Knowledge Organization System), OWL (Web Ontology Language), or custom vocabularies. Examples include: skos:exactMatch: The source and target concepts are equivalent (e.g., a REDCap variable "Marital Status" maps exactly to SNOMED CT 125680007). skos:closeMatch: The concepts are very similar but not identical. skos:broadMatch or skos:narrowMatch: The source concept is broader or narrower than the target.|
-| CONFIDENCE                 | |
+| CONFIDENCE                 |The confidence level in an SSSOM mapping table is a numerical value, typically between 0.0 and 1.0, that represents the degree of certainty that the mapping between two concepts is correct or appropriate. It reflects the reliability of the relationship specified by the predicate_id (e.g., skos:exactMatch, skos:closeMatch) and is used to inform users or systems about the level of confidence of the mapping. |
 | QUALIFIER_CONCEPT_ID       | |
 | QUALIFIER_SOURCE_VALUE     | |
 
