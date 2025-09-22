@@ -5,8 +5,8 @@
  - Manage variable extensions and create custom concepts to address terminology gaps.
  
  ## Mapping Overview
- <img width="1805" height="692" alt="image" src="https://github.com/user-attachments/assets/1f70f5fd-debb-40f4-9fe5-7248cea21f8a" />
 
+<img width="1840" height="710" alt="image" src="https://github.com/user-attachments/assets/3044252f-6952-42b5-8c68-d86d3fa7cb4c" />
 
 
 
