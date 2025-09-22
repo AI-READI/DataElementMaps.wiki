@@ -1,6 +1,6 @@
 ## AI-READI value-set mapping table Explained
-### Source Columns
-| Survey Data Source     | comments |
+### Survey Data Source Columns
+| Source     | comments |
 |------------------------|---|
 | FORM_NAME              | survey instrument form name |
 | FIELD_ID               | each data element field id|
